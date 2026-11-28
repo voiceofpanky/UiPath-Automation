@@ -6,7 +6,8 @@
   "dependencies": {
     "UiPath.IntegrationService.Activities": "[1.36.0]",
     "UiPath.PDF.Activities": "[4.7.0]",
-    "UiPath.System.Activities": "[26.10.1]"
+    "UiPath.System.Activities": "[26.10.1]",
+    "UiPath.UIAutomation.Activities": "[26.10.8]"
   },
   "webServices": [],
   "entitiesStores": [],

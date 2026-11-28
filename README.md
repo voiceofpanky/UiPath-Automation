@@ -44,6 +44,58 @@ The following image shows the UiPath workflow used for the PDF automation:
 
 ![UiPath PDF Automation workflow](UI-Path-PDF-Automation.jpg)
 
+## Use case 2: browser automation
+
+`DesktopAppAutomationDemo.xaml` automates a search workflow in Microsoft Edge using UiPath browser automation activities. It opens or attaches to a Google page, searches for `stemspark4kids-whiteboard`, submits the search, and opens the `StemSpark4kids Whiteboard App` result.
+
+### Workflow demonstration
+
+The following image shows the browser automation workflow:
+
+![Desktop app browser automation demonstration](DesktopAppAutomationDemo.jpg)
+
+### Steps performed
+
+1. **Open or attach to Microsoft Edge**
+   - The `Use Browser Edge: Google` application card targets Microsoft Edge.
+   - The browser scope is configured for a Google page.
+   - The application card attaches by browser instance and uses the configured Google URL and page selectors.
+
+2. **Enter the search text**
+   - `Type Into 'TEXTAREA ti6dpd'` targets the Google search text area.
+   - The workflow types:
+     ```text
+     stemspark4kids-whiteboard
+     ```
+   - The activity activates the browser and types into the search field.
+
+3. **Submit the Google search**
+   - `Keyboard Shortcuts` sends the Enter key to submit the search.
+   - The shortcut uses the configured hardware-events interaction mode.
+
+4. **Open the expected result**
+   - `Click 'StemSpark4kids Whiteboa…'` targets the Google search result heading.
+   - The workflow clicks the result named `StemSpark4kids Whiteboard App`.
+   - The click is performed on the Google search results page.
+
+5. **Complete the browser sequence**
+   - After the result is clicked, the browser automation sequence ends.
+   - The workflow does not currently extract page content, validate the destination page, or perform additional actions after opening the result.
+
+### Browser automation prerequisites
+
+- Microsoft Edge must be installed and available on the execution machine.
+- The machine must have network access to Google and the target search result.
+- The Google page structure and result text must remain compatible with the configured selectors.
+- The target result must be available under the name `StemSpark4kids Whiteboard App`.
+
+### Browser automation limitations
+
+- The search term is hard-coded as `stemspark4kids-whiteboard`.
+- The workflow depends on Google and Microsoft Edge being available.
+- The result click depends on the visible result text and the captured Google selectors.
+- No post-click validation is configured.
+
 ## Prerequisites
 
 - UiPath Studio compatible with the project version.

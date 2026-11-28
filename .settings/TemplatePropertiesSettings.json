@@ -1,1 +1,1 @@
-{"Workflows":[{"FilePath":"Main.xaml","Activities":[{"IdRef":"ReadPDFText_2","TemplateValueProperties":["FileName"]}]}]}
+{"Workflows":[{"FilePath":"Main.xaml","Activities":[{"IdRef":"ReadPDFText_2","TemplateValueProperties":["FileName"]}]},{"FilePath":"../../../../AppData/Local/Temp/cov2ixng.xaml","Activities":null},{"FilePath":"DesktopAppAutomationDemo.xaml","Activities":[]}]}

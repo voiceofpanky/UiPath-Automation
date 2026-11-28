@@ -100,7 +100,7 @@ The workflow then executes the `Finally` block and logs `Finally block executed`
 
 ## Use case 2: browser automation
 
-`DesktopAppAutomationDemo.xaml` automates a search workflow in Microsoft Edge using UiPath browser automation activities. It opens or attaches to a Google page, searches for `stemspark4kids-whiteboard`, submits the search, and opens the `StemSpark4kids Whiteboard App` result.
+`DesktopAppAutomationDemo.xaml` automates a search workflow in Chrome using UiPath browser automation activities. It opens or attaches to a Google page, searches for `stemspark4kids-whiteboard`, submits the search, and opens the `StemSpark4kids Whiteboard App` result.
 
 ### Workflow demonstration
 
@@ -110,8 +110,8 @@ The following image shows the browser automation workflow:
 
 ### Steps performed
 
-1. **Open or attach to Microsoft Edge**
-   - The `Use Browser Edge: Google` application card targets Microsoft Edge.
+1. **Open or attach to Google Chrome**
+   - The `Use Browser Edge: Google` application card targets Chrome browser.
    - The browser scope is configured for a Google page.
    - The application card attaches by browser instance and uses the configured Google URL and page selectors.
 

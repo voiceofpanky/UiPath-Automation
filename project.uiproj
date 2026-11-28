@@ -1,0 +1,6 @@
+{
+  "Name": "DemoApp",
+  "ProjectType": "Process",
+  "Description": "Blank Template",
+  "MainFile": "Main.xaml"
+}

@@ -38,6 +38,12 @@ The entry point is `Main.xaml`. The main processing sequence is organized as fol
    - If an exception occurs, a message box displays a maintenance message.
    - The `Finally` block logs that it was executed.
 
+## Workflow demonstration
+
+The following image shows the UiPath workflow used for the PDF automation:
+
+![UiPath PDF Automation workflow](UI-Path-PDF-Automation.jpg)
+
 ## Prerequisites
 
 - UiPath Studio compatible with the project version.
@@ -100,3 +106,5 @@ The workflow then executes the `Finally` block and logs `Finally block executed`
 - `Main.xaml` — process entry point and PDF extraction workflow.
 - `project.json` — project metadata and package dependencies.
 - `README.md` — this use-case and setup documentation.
+
+
